@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "fecha": "25/02/2026",
+    "nombre": "Revisar pendientes",
+    "descripcion": "( ^-^ )",
+    "prioridad": 5,
+    "hora_inicio": "12:00",
+    "hora_fin": "12:30",
+    "categoria": "General",
+    "creada_en": "2026-02-24T17:45:38"
+  }
+]
